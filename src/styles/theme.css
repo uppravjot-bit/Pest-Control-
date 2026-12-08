@@ -1,0 +1,67 @@
+:root {
+  --bpc-crimson: #A10000;
+  --bpc-crimson-rgb: 161, 1, 1;
+  --bpc-dark-crimson: #7A0000;
+  --bpc-deepest-crimson: #5A0000;
+  --bpc-accent-yellow: #F5C542;
+  --bpc-bg: #FFFFFF;
+  --bpc-light-bg: #FDF7F7;
+  --bpc-dark-text: #231717;
+  --bpc-secondary-text: #6D5F5F;
+  --bpc-border: #EFE1E1;
+  --bpc-cta-crimson: #A10000;
+  --bpc-white: #FFFFFF;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--bpc-dark-text);
+    background-color: var(--bpc-bg);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1, h2, h3, .font-serif-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-hindi {
+    font-family: var(--font-devanagari);
+  }
+}
+
+/* Smooth floating action pulse ring (respects prefers-reduced-motion) */
+@keyframes bpc-whatsapp-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  70% {
+    transform: scale(1.38);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.38);
+    opacity: 0;
+  }
+}
+
+.bpc-wa-pulse {
+  animation: bpc-whatsapp-pulse 2.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .bpc-wa-pulse {
+    animation: none;
+  }
+}

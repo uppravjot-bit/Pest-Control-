@@ -1,0 +1,6 @@
+/* Google Fonts (Instrument Serif, Inter, Noto Sans Devanagari) are preconnected and loaded in index.html */
+:root {
+  --font-display: 'Instrument Serif', 'Noto Sans Devanagari', Georgia, serif;
+  --font-sans: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+  --font-devanagari: 'Noto Sans Devanagari', 'Inter', system-ui, sans-serif;
+}

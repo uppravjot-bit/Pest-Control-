@@ -1,0 +1,6 @@
+{
+  "name": "Bareilly Pest Control",
+  "description": "Looking for pest control services in Bareilly? Contact Bareilly Pest Control for anti-termite treatment, mosquito, rat, lizard and residential & commercial pest management solutions. Call 09634696252.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
